@@ -1,0 +1,2 @@
+body{box-sizing:border-box;margin:0 auto;max-width:1024px;padding:20px}.toolbar{display:flex;gap:10px;margin-bottom:20px}.toolbar button{background:#fff;border:1px solid #ccc;cursor:pointer;padding:8px 16px}.toolbar button.active{background:#007bff;border-color:#007bff;color:#fff}.project-list{column-count:3;column-gap:20px}.project-item{break-inside:avoid;margin-bottom:20px;page-break-inside:avoid}.project-item img{border-radius:8px;display:block;height:auto;width:100%}
+/*# sourceMappingURL=main.cc0ea67e.css.map*/
