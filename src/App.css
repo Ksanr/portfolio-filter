@@ -1,38 +1,40 @@
-.App {
-  text-align: center;
+body {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.toolbar {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.toolbar button {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+.toolbar button.active {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
 }
 
-.App-link {
-  color: #61dafb;
+.project-list {
+  column-count: 3;
+  column-gap: 20px; /* горизонтальный промежуток между колонками */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.project-item {
+  break-inside: avoid; /* предотвращает разрыв элемента между колонками */
+  margin-bottom: 20px; /* вертикальный промежуток между карточками внутри колонки */
+}
+
+.project-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px; /* опционально, для красоты */
 }
